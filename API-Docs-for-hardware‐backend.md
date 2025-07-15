@@ -4,15 +4,19 @@ Topic: machine/{machine_id}/report/hourly
 Payload(JSON):
 ```json
 {
-  "machine_id": "f8a7e6d5-c4b3-a2a1-1234-567890abcdef",
-  "report_timestamp": "2025-07-04T08:00:00Z", // End of the hour this report covers
-  "total_ro_dispensed": int
-  "total_al_dispensed": int
-  "total_mi_dispensed": int
-  "total_qr_revenue": 50, // baht
-  "total_cash_revenue": 20, // baht
-  "number_of_qr_transactions": 5,
-  "number_of_cash_transactions": 3,
+  "report_timestamp": "2025-07-15T10:00:00Z",
+  "total_ro_dispensed": 5,
+  "total_al_dispensed": 4,
+  "total_mi_dispensed": 3,
+  "total_qr_revenue": 200,
+  "total_cash_revenue": 200,
+  "num_cash_transaction": 10,
+  "num_qr_transaction": 20,
+  "total_s_btl_count": 5,
+  "total_m_btl_count": 10,
+  "total_l_btl_count": 10,
+  "total_xl_btl_count": 5
 }
 ```
+
 
