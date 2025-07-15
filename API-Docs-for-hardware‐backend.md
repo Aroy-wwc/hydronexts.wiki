@@ -23,7 +23,7 @@ Payload(JSON):
 2. create .env (using .env provided in back-front discord pinned)
 3. npm install
 4. node mqtt-listener.js
-5. Publish a message to machines/c3e1d34a-5dca-481e-a43d-18b20ce6f206/report/hourly topic
+5. Publish a message to machines/c3e1d34a-5dca-481e-a43d-18b20ce6f206/report/hourly topic, QoS:1
 6. Check Result
 <img width="516" height="220" alt="image" src="https://github.com/user-attachments/assets/b632b0af-d081-4204-ad4b-05595f5f4167" />
 
